@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+Data/hybrid_index.npz
+Data/hybrid_meta.json
+Data/chat_history.json
+Data/unanswered_queries.json
+
+src/Data/hybrid_index.npz
+src/Data/hybrid_meta.json
+src/Data/chat_history.json
+src/Data/unanswered_queries.json
+
+

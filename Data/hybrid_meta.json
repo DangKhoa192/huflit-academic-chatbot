@@ -1,0 +1,103 @@
+{
+  "fingerprint": "67cfde84577ed612071af9f9587489eae3baecef6b588ef1f6efa8da616836ba",
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "count": 16,
+  "chunks": [
+    {
+      "chunk_id": "DieuKienTotNghiepNganhCNTT_2023.txt::chunk_0",
+      "source": "DieuKienTotNghiepNganhCNTT_2023.txt",
+      "title": "Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HC...",
+      "text": "Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:\n\nSinh viên được xét công nhận tốt nghiệp nếu hội đủ các điều kiện sau:\n  - Hoàn tất các yêu cầu bắt buộc trong chương trình đào tạo và tích lũy ít nhất 141 TC.\n  - Đạt điểm trung bình tích lũy theo quy định hiện hành.\n  - Có chứng chỉ học phần Giáo dục quốc phòng và điểm đạt học phần Giáo dục thể chất.\n  - Có chứng chỉ TOEIC 450 điểm trở lên (hoặc tương đương).\n  - Không bị truy cứu trách nhiệm hình sự và không đang trong thời gian bị kỷ luật ở mức đình chỉ học tập cho đến thời điểm xét tốt nghiệp.\n  - Không quá thời hạn tối đa được phép học tại trường.\nSinh viên tốt nghiệp được cấp bằng Cử nhân ngành Công nghệ thông tin của Bộ Giáo dục và Đào tạo Việt Nam."
+    },
+    {
+      "chunk_id": "HuongDanGiaHanHocPhi.txt::chunk_0",
+      "source": "HuongDanGiaHanHocPhi.txt",
+      "title": "Hướng dẫn gia hạn học phí Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)",
+      "text": "Hướng dẫn gia hạn học phí Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)\n\n- Sau khi có thông báo đóng tiền học phí mỗi đầu học kỳ, nhà trường sẽ đính kèm hướng dẫn Gia hạn học phí.\n  - Sinh viên thuộc diện gia đình chính sách, sinh viên có hoàn cảnh đặc biệt khó khăn không thể đóng học phí đúng hạn, hoặc không thể đóng đủ học phí theo quy định, đề nghị sinh viên thực hiện thủ tục xin gia hạn thời gian đóng học phí:\n    - Bước 1: Tải đơn xin gia hạn đóng học phí theo mẫu đã đăng trên website Trường. \n    - Bước 2: Điền đầy đủ thông tin theo mẫu.\n    - Bước 3: Nộp đơn đã điền đủ thông tin về văn phòng Khoa theo thời gian đã nêu rõ trong thông báo đóng học phí. Các Khoa tổng hợp và gửi về Phòng Chính trị - Công tác Sinh viên. Thời gian hoàn tất học phí của sinh viên được phép gia hạn tối đa 01 tháng tính từ hạn chót đóng học phí theo quy định."
+    },
+    {
+      "chunk_id": "HuongDanGiaHanHocPhi.txt::chunk_1",
+      "source": "HuongDanGiaHanHocPhi.txt",
+      "title": "Lưu ý:",
+      "text": "Lưu ý: \n  - Đơn xin gia hạn nộp học phí hợp lệ là đơn phải có chữ ký của người viết đơn và xác nhận của địa phương (bao gồm chữ ký và đóng dấu tròn, mực dấu màu đỏ). Sinh viên theo dõi kết quả xét duyệt gia hạn học phí đăng trên website Trường.\n  - Sinh viên không hoàn thành nghĩa vụ đóng học phí hoặc không đóng học phí đúng hạn sẽ: cảnh cáo học vụ, không được giải quyết thi cuối học kỳ, làm khóa luận, không được giới thiệu thực tập và chứng nhận các hồ sơ, giấy tờ liên quan; đồng thời tùy theo mức độ có thể bị xử lý buộc ngưng học hoặc thôi học theo quy định."
+    },
+    {
+      "chunk_id": "KyHieuPhongHocVaCacCoSoHuflit.txt::chunk_0",
+      "source": "KyHieuPhongHocVaCacCoSoHuflit.txt",
+      "title": "Ký hiệu phòng học và các cơ sở Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)",
+      "text": "Ký hiệu phòng học và các cơ sở Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) \n(cập nhật bổ sung - ngày 15/09/2025)\n\nNhà trường thông báo về ký hiệu phòng học và các cơ sở (cập nhật bổ sung - ngày 15/09/2025) như sau:\n  Kí hiệu A.., B.., HT6, LAB, PM..: Cơ sở 828 Sư Vạn Hạnh (Phường Hòa Hưng)\n  Kí hiệu K..: Cơ sở 32 Trường Sơn (Phường Tân Sơn Hòa)\n  Kí hiệu HA.., HB..: Cơ sở 806 Lê Quang Đạo (Xã Hóc Môn)\n  Kí hiệu G..: Cơ sở 52-70 Ba Gia (Phường Tân Sơn Nhất)\nCơ sở học các môn Giáo dục thể chất:\n  Cơ sở Hóc Môn: HB0601, HB0602-1, HB0602-2, HB0602-3, HB0602-4, HB0701, HB0702, HB0703, HB0704\n    HSSK1, HSSK2: Sân sự kiện\n    HSĐN: Sân đa năng\n    HSBĐ: Sân bóng đá\n    HPKB1, HPKB2, HPKB3: Sân Pickleball\n  HBL1: Hồ bơi 317 địa chỉ 139 Đ Lê Lợi, Xã Hóc Môn"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_0",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Phương pháp đánh giá kết quả học tập của sinh viên ngành Công nghệ thông tin Trường Đại...",
+      "text": "Phương pháp đánh giá kết quả học tập của sinh viên ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_1",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Các phương pháp đánh giá được sử dụng trong chương trình đào tạo của khoa CNTT được chi...",
+      "text": "Các phương pháp đánh giá được sử dụng trong chương trình đào tạo của khoa CNTT được chia thành 2 loại chính là đánh giá theo tiến trình (On-going/Formative Assessment) và đánh giá tổng kết/định kỳ (Summative Assessment).\n⮚ Đánh giá tiến trình (On-going/Formative Assessment)\nMục đích của đánh giá tiến trình là nhằm cung cấp kịp thời các thông tin phản hồi của người dạy và người học về những tiến bộ cũng như những điểm cần khắc phục xuất hiện trong quá trình dạy học.\nCác phương pháp đánh giá cụ thể với loại đánh giá tiến trình được TCE áp dụng gồm: đánh giá chuyên cần (Attendance Check), đánh giá bài tập (Work Assigment), và đánh giá thuyết trình (Oral Presentation)."
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_2",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "1. Đánh giá chuyên cần (Attendence Check)",
+      "text": "1. Đánh giá chuyên cần (Attendence Check)\nNgoài thời gian tự học, sự tham gia thường xuyên của sinh viên cũng như những đóng góp của sinh viên trong khóa học cũng phản ánh thái độ học tập của họ đối với khóa học. Việc đánh giá chuyên cần được thực hiện theo Rubric 1 hoặc 2 tùy thuộc vào học phần lý thuyết hay đồ án.\n2. Đánh giá bài tập (Work Assigment)\nNgười học được yêu cầu thực hiện một số nội dung liên quan đến bài học trong giờ học hoặc sau giờ học trên lớp. Các bài tập này có thể được thực hiện bởi cá nhân hoặc nhóm và được đánh giá theo các tiêu chí cụ thể trong Rubric 3.\n3. Đánh giá thuyết trình (Oral Presentaion)"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_3",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Trong một số môn học thuộc chương trình đào tạo của TCE, sinh viên được yêu cầu yêu làm...",
+      "text": "Trong một số môn học thuộc chương trình đào tạo của TCE, sinh viên được yêu cầu yêu làm việc theo nhóm để giải quyết một vấn đề, tình huống hay nội dung liên quan đến bài học và trình bày kết quả của nhóm mình trước các nhóm khác. Hoạt động này không những giúp sinh viên đạt được những kiến thức chuyên ngành mà còn giúp sinh viên phát triển các kỹ năng như kỹ năng giao tiếp, thương lượng, làm việc nhóm. Để đánh giá mức độ đạt được các kỹ năng này của sinh viên có thể sử dụng các tiêu chí đánh giá cụ thể như Rubric 4."
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_4",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "⮚ Đánh giá tổng kết/định kỳ (Summative Assessment)",
+      "text": "⮚ Đánh giá tổng kết/định kỳ (Summative Assessment)\nMục đích của loại đánh giá này là đưa ra những kết luận, phân hạng về mức độ đạt được mục tiêu và chất lượng đầu ra, sự tiến bộ của người học tại thời điểm ấn định trong quá trình dạy học gồm đánh giá cuối chương trình học, đánh giá giữa học kỳ, và đánh giá cuối học kỳ.\nCác phương pháp đánh giá được TCE sử dụng trong loại đánh giá này gồm có: Kiểm tra viết (Written Exam), Kiểm tra trắc nghiệm (Multiple choice Exam), Bảo vệ và thi vấn đáp (Oral Exam), Báo cáo (Written Report), Thuyết trình (Oral Presentation), đánh giá làm việc nhóm (Teamwork Assesment) và Đánh giá đồng cấp (Peer Assessment).\n4. Kiểm tra viết (Written Exam)"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_5",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Theo phương pháp đánh giá này, sinh viên được yêu cầu trả lời một số câu hỏi, bài tập h...",
+      "text": "Theo phương pháp đánh giá này, sinh viên được yêu cầu trả lời một số câu hỏi, bài tập hay ý kiến cá nhân về những vấn đề liên quan đến yêu cầu chuẩn đầu về kiến thức của học phần và được đánh giá dựa trên đáp án được thiết kế sẵn. Thang điểm đánh giá được sử dụng trong phương pháp đánh giá này là thang 10. Số lượng câu hỏi trong bài đánh giá được thiết kế tùy thuộc vào yêu cầu nội dung kiến thức của học phần.\n5. Kiểm tra trắc nghiệm (Multiple choice exam)"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_6",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Phương pháp đánh giá này tương tự như phương pháp kiểm tra viết, sinh viên được yêu cầu...",
+      "text": "Phương pháp đánh giá này tương tự như phương pháp kiểm tra viết, sinh viên được yêu cầu trả lời các câu hỏi liên quan dựa trên đáp án được thiết kế sẵn. Điểm khác là trong phương pháp đánh giá này sinh viên trả lời các câu hỏi yêu cầu dựa trên các gợi ý trả lời cũng được thiết kế và in sẵn trong đề thi.\n6. Bảo vệ và thi vấn đáp (Oral Exam)\nTrong phương pháp đánh giá này, sinh viên được được đánh gia thông qua phỏng vấn, hỏi đáp trực tiếp. Các tiêu chí đánh giá cụ thể cho phương pháp đánh giá này được thể hiện trong Rubric 5.\n7. Báo cáo (Written Report)"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_7",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Sinh viên được đánh giá thông qua sản phẩm báo cáo của sinh viên, bao gồm cả nội dung t...",
+      "text": "Sinh viên được đánh giá thông qua sản phẩm báo cáo của sinh viên, bao gồm cả nội dung trình bày trong báo cáo, cách thức trình bày thuyết minh, bản vẽ/ hình ảnh trong báo cáo. Tiêu chí đánh giá cụ thể theo phương pháp này theo Rubric 6.\n8. Đánh giá thuyết trình (Oral Presentaion)\nPhương pháp đánh giá này hoàn toàn giống với phương pháp đánh giá thuyết trình trong loại đánh giá tiến trình theo Rubric 4. Đánh giá được thực hiện theo định kỳ (giữa kỳ, cuối kỳ, hay cuối khóa).\n9. Đánh giá làm việc nhóm (Peer Assessment)"
+    },
+    {
+      "chunk_id": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt::chunk_8",
+      "source": "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt",
+      "title": "Đánh giá làm việc nhóm được áp dụng khi triển khai hoạt động dạy học theo nhóm và được ...",
+      "text": "Đánh giá làm việc nhóm được áp dụng khi triển khai hoạt động dạy học theo nhóm và được dùng để đánh giá kỹ năng làm việc nhóm của sinh viên. Tiêu chí đánh giá cụ thể theo Rubric 7."
+    },
+    {
+      "chunk_id": "XinCapGiayXacNhanSinhVienHuflit.txt::chunk_0",
+      "source": "XinCapGiayXacNhanSinhVienHuflit.txt",
+      "title": "Làm sao để xin cấp giấy xác nhận sinh viên đang học tại Trường Đại học Ngoại ngữ - Tin ...",
+      "text": "Làm sao để xin cấp giấy xác nhận sinh viên đang học tại Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)?\n\nNhằm tạo điều kiện thuận lợi cho sinh viên trong việc cấp giấy xác nhận sinh viên, Trường Đại học Ngoại ngữ - Tin học thành phố Hồ Chí Minh thông báo đến sinh viên toàn trường việc đăng ký cấp Giấy xác nhận sinh viên theo hình thức trực tuyến như sau:\n          Bước 1: Sinh viên đăng nhập vào cổng thông tin theo đường dẫn https://portal.huflit.edu.vn\n          Bước 2: Chọn vào mục “Xin giấy xác nhận” trong menu “Chức năng trực tuyến”.\n          Bước 3: Chọn loại Giấy xác nhận và nội dung cần xác nhận theo yêu cầu.\n          Bước 4: Chọn nơi nhận “Cơ sở Sư Vạn Hạnh” hoặc “Cơ sở Hóc Môn”.\n          Bước 5: Chọn vào ô “Đăng ký” để kết thúc việc đăng ký."
+    },
+    {
+      "chunk_id": "XinCapGiayXacNhanSinhVienHuflit.txt::chunk_1",
+      "source": "XinCapGiayXacNhanSinhVienHuflit.txt",
+      "title": "Việc cấp Giấy xác nhận sinh viên theo hình thức trực tuyến sẽ được áp dụng kể từ ngày 0...",
+      "text": "Việc cấp Giấy xác nhận sinh viên theo hình thức trực tuyến sẽ được áp dụng kể từ ngày 05/9/2022. Thời gian và địa điểm nhận giấy xác nhận, cụ thể như sau:\nCơ sở Sư Vạn Hạnh: Sau 15g00 các ngày Thứ hai, tư và sáu hàng tuần tại Thùng trả hồ sơ trước Phòng CT-CTSV, sảnh B, cơ sở Sư Vạn Hạnh.\nCơ sở Hóc Môn: Sau 15g30 các ngày Thứ hai, tư và sáu hàng tuần tại Phòng CT-CTSV, Sảnh Khu A, cơ sở Hóc Môn.\nLưu ý:\n- Sinh viên có thể kiểm tra tiến trình in Giấy xác nhận trong mục trạng thái. Trường hợp sinh viên đăng ký giấy xác nhận mà chưa hoàn thành việc in giấy, sinh viên không thể đăng ký thêm. (Xem Hướng dẫn quy trình cấp giấy xác nhận sinh viên online đính kèm)."
+    },
+    {
+      "chunk_id": "XinCapGiayXacNhanSinhVienHuflit.txt::chunk_2",
+      "source": "XinCapGiayXacNhanSinhVienHuflit.txt",
+      "title": "- Đề nghị Sinh viên nghiêm túc thực hiện việc đăng ký cấp giấy xác nhận sinh viên. Nếu ...",
+      "text": "- Đề nghị Sinh viên nghiêm túc thực hiện việc đăng ký cấp giấy xác nhận sinh viên. Nếu quá thời hạn 30 ngày kể từ ngày ký giấy xác nhận sinh viên, mà sinh viên không đến nhận giấy đã đăng ký, Trường sẽ thu hồi giấy xác nhận và trừ điểm rèn luyện sinh viên tại Điều 5 của Bảng chấm điểm rèn luyện trong học kỳ gần nhất thực hiện việc đánh giá Rèn luyện sinh viên.\n- Thông báo này thay thế cho Thông báo số 85/TB-ĐNT, ngày 12/8/2020 về việc Cấp giấy xác nhận sinh viên theo hình thức đăng ký trực tuyến."
+    }
+  ]
+}

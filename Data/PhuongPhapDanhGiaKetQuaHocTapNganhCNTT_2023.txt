@@ -1,0 +1,34 @@
+Phương pháp đánh giá kết quả học tập của sinh viên ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:
+
+	Các phương pháp đánh giá được sử dụng trong chương trình đào tạo của khoa CNTT được chia thành 2 loại chính là đánh giá theo tiến trình (On-going/Formative Assessment) và đánh giá tổng kết/định kỳ (Summative Assessment).
+	⮚ Đánh giá tiến trình (On-going/Formative Assessment)
+	Mục đích của đánh giá tiến trình là nhằm cung cấp kịp thời các thông tin phản hồi của người dạy và người học về những tiến bộ cũng như những điểm cần khắc phục xuất hiện trong quá trình dạy học.
+	Các phương pháp đánh giá cụ thể với loại đánh giá tiến trình được TCE áp dụng gồm: đánh giá chuyên cần (Attendance Check), đánh giá bài tập (Work Assigment), và đánh giá thuyết trình (Oral Presentation).
+	1. Đánh giá chuyên cần (Attendence Check)
+	Ngoài thời gian tự học, sự tham gia thường xuyên của sinh viên cũng như những đóng góp của sinh viên trong khóa học cũng phản ánh thái độ học tập của họ đối với khóa học. Việc đánh giá chuyên cần được thực hiện theo Rubric 1 hoặc 2 tùy thuộc vào học phần lý thuyết hay đồ án.
+	2. Đánh giá bài tập (Work Assigment)
+	Người học được yêu cầu thực hiện một số nội dung liên quan đến bài học trong giờ học hoặc sau giờ học trên lớp. Các bài tập này có thể được thực hiện bởi cá nhân hoặc nhóm và được đánh giá theo các tiêu chí cụ thể trong Rubric 3.
+	3. Đánh giá thuyết trình (Oral Presentaion)
+	Trong một số môn học thuộc chương trình đào tạo của TCE, sinh viên được yêu cầu yêu làm việc theo nhóm để giải quyết một vấn đề, tình huống hay nội dung liên quan đến bài học và trình bày kết quả của nhóm mình trước các nhóm khác. Hoạt động này không những giúp sinh viên đạt được những kiến thức chuyên ngành mà còn giúp sinh viên phát triển các kỹ năng như kỹ năng giao tiếp, thương lượng, làm việc nhóm. Để đánh giá mức độ đạt được các kỹ năng này của sinh viên có thể sử dụng các tiêu chí đánh giá cụ thể như Rubric 4.
+
+	⮚ Đánh giá tổng kết/định kỳ (Summative Assessment)
+	Mục đích của loại đánh giá này là đưa ra những kết luận, phân hạng về mức độ đạt được mục tiêu và chất lượng đầu ra, sự tiến bộ của người học tại thời điểm ấn định trong quá trình dạy học gồm đánh giá cuối chương trình học, đánh giá giữa học kỳ, và đánh giá cuối học kỳ.
+	Các phương pháp đánh giá được TCE sử dụng trong loại đánh giá này gồm có: Kiểm tra viết (Written Exam), Kiểm tra trắc nghiệm (Multiple choice Exam), Bảo vệ và thi vấn đáp (Oral Exam), Báo cáo (Written Report), Thuyết trình (Oral Presentation), đánh giá làm việc nhóm (Teamwork Assesment) và Đánh giá đồng cấp (Peer Assessment).
+	4. Kiểm tra viết (Written Exam)
+	Theo phương pháp đánh giá này, sinh viên được yêu cầu trả lời một số câu hỏi, bài tập hay ý kiến cá nhân về những vấn đề liên quan đến yêu cầu chuẩn đầu về kiến thức của học phần và được đánh giá dựa trên đáp án được thiết kế sẵn. Thang điểm đánh giá được sử dụng trong phương pháp đánh giá này là thang 10. Số lượng câu hỏi trong bài đánh giá được thiết kế tùy thuộc vào yêu cầu nội dung kiến thức của học phần.
+	5. Kiểm tra trắc nghiệm (Multiple choice exam)
+	Phương pháp đánh giá này tương tự như phương pháp kiểm tra viết, sinh viên được yêu cầu trả lời các câu hỏi liên quan dựa trên đáp án được thiết kế sẵn. Điểm khác là trong phương pháp đánh giá này sinh viên trả lời các câu hỏi yêu cầu dựa trên các gợi ý trả lời cũng được thiết kế và in sẵn trong đề thi.
+	6. Bảo vệ và thi vấn đáp (Oral Exam)
+	Trong phương pháp đánh giá này, sinh viên được được đánh gia thông qua phỏng vấn, hỏi đáp trực tiếp. Các tiêu chí đánh giá cụ thể cho phương pháp đánh giá này được thể hiện trong Rubric 5.
+	7. Báo cáo (Written Report)
+	Sinh viên được đánh giá thông qua sản phẩm báo cáo của sinh viên, bao gồm cả nội dung trình bày trong báo cáo, cách thức trình bày thuyết minh, bản vẽ/ hình ảnh trong báo cáo. Tiêu chí đánh giá cụ thể theo phương pháp này theo Rubric 6.
+	8. Đánh giá thuyết trình (Oral Presentaion)
+	Phương pháp đánh giá này hoàn toàn giống với phương pháp đánh giá thuyết trình trong loại đánh giá tiến trình theo Rubric 4. Đánh giá được thực hiện theo định kỳ (giữa kỳ, cuối kỳ, hay cuối khóa).
+	9. Đánh giá làm việc nhóm (Peer Assessment)
+	Đánh giá làm việc nhóm được áp dụng khi triển khai hoạt động dạy học theo nhóm và được dùng để đánh giá kỹ năng làm việc nhóm của sinh viên. Tiêu chí đánh giá cụ thể theo Rubric 7.
+
+
+
+
+
+
