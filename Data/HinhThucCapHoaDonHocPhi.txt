@@ -1,0 +1,3 @@
+Hình thức cấp hóa đơn học phí cho sinh viên:
+
+	Sau khi sinh viên đóng tiền qua cổng thanh toán của Nhà trường, trong vòng 5-7 ngày, sinh viên đăng nhập vào tài khoản email của mình do HUFLIT cấp (Mã sinh viên@st.huflit.edu.vn) hoặc vào website https://portal.huflit.edu.vn/ để nhận hóa đơn điện tử từ Phòng Kế hoạch - Tài chính. Nếu qua thời gian trên mà sinh viên chưa nhận được hóa đơn điện tử qua email thì sinh viên phải liên hệ ngay với Phòng KH-TC để kiểm tra, đối chiếu.

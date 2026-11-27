@@ -1,0 +1,15 @@
+Hình thức đóng học phí:
+
+Nộp học phí qua cổng thanh toán của Trường:
+Sinh viên nộp học phí qua cổng thanh toán và thực hiện theo các bước sau:
+    - Bước 1: Sinh viên truy cập vào trang: https://e-bills.vn/pay/huflitvà nhậpmãsinh viên vào ô “Mã sinh viên”, sau đó nhấn “tìm kiếm” để truy vấn học phí.
+    - Bước 2: Chọn Icon của đơn vị kết nối với cổng thanh toán Trường.
+
+a/Nếu chọn Icon QR Pay. Chọn “Thanh toán” => chụp màn hình có mã QR, mở ứng dụng Ngân hàng trên điện thoại - chèn hình ảnh vừa chụp tiến hành xác thực để hoàn tất thanh toán hoặc,
+	Sinh viên cũng có thể chọn thanh toán bằng hình thức nộp tiền mặt tại bất cứ ngân hàng nào tại Việt Nam bằng cách bấm vào “ Phiếu đóng tiền”, màn hình sẽ hiện ra các thông tin để thanh toán (thông tin bên cạnh mã QR được tạo ra). Trong đó, thông tin nộp tiền như sau:
+        Số tài khoản và số tiền: là số tài khoản và số tiền có trên phiếu đóng tiền
+            Ngân hàng nhận: Ngân hàng nông nghiệp và Phát triển nông thôn Việt Nam (nếu chọn Icon Viet QR).
+            Nội dung: ghitheo nội dung có tên trên phiếu đóng tiền 
+
+b/ Nếu chọn VNPAY thì bấm vào Chọn “Thanh toán” => chọn biểu tượng ngân hàng tương ứng đang sử dụng/cài đặt sẵn trên máy sau đó đăng nhập để hoàn tất thanh toán.
+	Trong trường hợp không thể đăng nhập tự động, chụp màn hình có mã QR, mở ứng dụng Ngân hàng trên điện thoại chọn tính năng QRPAY- chèn hình ảnh vừa chụp tiến hành xác thực để hoàn tất thanh toán.

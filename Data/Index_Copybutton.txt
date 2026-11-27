@@ -536,23 +536,69 @@
       border-color: rgba(96, 165, 250, 0.35);
     }
 
+    /* Suggestion chips (Thẻ gợi ý ngành / khóa) */
+    .suggestion-chips {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .suggestion-chip {
+      border: 1px solid #93c5fd;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: all 0.16s ease;
+    }
+
+    body.dark-mode .suggestion-chip {
+      border-color: rgba(96, 165, 250, 0.45);
+      background: rgba(59, 130, 246, 0.18);
+      color: #bfdbfe;
+    }
+
+    .suggestion-chip:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+
+    body.dark-mode .suggestion-chip:hover {
+      background: #2563eb;
+      border-color: #3b82f6;
+      color: #fff;
+    }
+
     .bubble-actions {
       margin-top: 10px;
       padding-top: 7px;
       border-top: 1px solid #f1f5f9;
       display: flex;
       justify-content: flex-end;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
     }
 
     body.dark-mode .bubble-actions {
       border-top-color: #263348;
     }
 
-    .btn-copy {
+    .btn-feedback,
+    .btn-copy,
+    .btn-speak {
       border: 1px solid #cbd5e1;
       background: #f8fafc;
       color: var(--muted);
-      padding: 4px 9px;
+      padding: 4px 10px;
       border-radius: 7px;
       cursor: pointer;
       font-size: 11.5px;
@@ -563,22 +609,46 @@
       transition: all 0.15s ease;
     }
 
-    body.dark-mode .btn-copy {
+    body.dark-mode .btn-feedback,
+    body.dark-mode .btn-copy,
+    body.dark-mode .btn-speak {
       border-color: #334155;
       background: #0f172a;
       color: #cbd5e1;
     }
 
-    .btn-copy:hover {
+    .btn-feedback:hover,
+    .btn-copy:hover,
+    .btn-speak:hover {
       border-color: var(--primary);
       background: var(--primary-light);
       color: var(--primary-dark);
     }
 
-    body.dark-mode .btn-copy:hover {
+    body.dark-mode .btn-feedback:hover,
+    body.dark-mode .btn-copy:hover,
+    body.dark-mode .btn-speak:hover {
       border-color: #60a5fa;
       background: rgba(59, 130, 246, 0.22);
       color: #bfdbfe;
+    }
+
+    .btn-feedback.active-like {
+      border-color: #86efac;
+      background: #f0fdf4;
+      color: #15803d;
+    }
+
+    body.dark-mode .btn-feedback.active-like {
+      border-color: rgba(34, 197, 94, 0.5);
+      background: rgba(34, 197, 94, 0.18);
+      color: #4ade80;
+    }
+
+    .btn-feedback.active-dislike {
+      border-color: var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger-text);
     }
 
     .btn-copy.copied {
@@ -593,11 +663,143 @@
       color: #4ade80;
     }
 
-    .btn-copy svg {
-      width: 13px;
-      height: 13px;
-      display: block;
+    .btn-speak.speaking {
+      border-color: #7dd3fc;
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+
+    body.dark-mode .btn-speak.speaking {
+      border-color: rgba(56, 189, 248, 0.5);
+      background: rgba(56, 189, 248, 0.18);
+      color: #7dd3fc;
+    }
+
+    .dislike-panel {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      animation: fadeIn 0.15s ease-out;
+    }
+
+    body.dark-mode .dislike-panel {
+      background: #0f172a;
+      border-color: #334155;
+    }
+
+    .dislike-panel-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .dislike-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .dislike-tag-btn {
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+
+    body.dark-mode .dislike-tag-btn {
+      border-color: #334155;
+      background: #162032;
+      color: #e2e8f0;
+    }
+
+    .dislike-tag-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    body.dark-mode .dislike-tag-btn:hover {
+      border-color: #60a5fa;
+      background: rgba(59, 130, 246, 0.22);
+      color: #bfdbfe;
+    }
+
+    .dislike-tag-btn.selected {
+      border-color: var(--danger-border);
+      background: var(--danger-bg);
+      color: var(--danger-text);
+    }
+
+    .dislike-custom-row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .dislike-custom-input {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+    }
+
+    body.dark-mode .dislike-custom-input {
+      border-color: #334155;
+      background: #162032;
+      color: #f1f5f9;
+    }
+
+    .dislike-custom-input:focus {
+      border-color: var(--primary);
+    }
+
+    .dislike-submit-btn {
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
       flex-shrink: 0;
+      transition: background-color 0.15s ease;
+    }
+
+    .dislike-submit-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .feedback-status {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--success);
+      font-weight: 600;
+      display: none;
+    }
+
+    .feedback-status.visible {
+      display: block;
+    }
+
+    .feedback-status.error {
+      color: var(--danger-text);
     }
 
     .btn-scroll-bottom {
@@ -663,11 +865,11 @@
 
     .composer-pill {
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       gap: 6px;
       background: #f8fafc;
       border: 1.5px solid #cbd5e1;
-      border-radius: 999px;
+      border-radius: 22px;
       padding: 5px 6px 5px 18px;
       transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
     }
@@ -689,18 +891,24 @@
       box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.22);
     }
 
-    .composer-pill input {
+    .composer-pill textarea {
       flex: 1;
       min-width: 0;
       border: none;
       background: transparent;
       padding: 8px 4px;
       font-size: 14px;
+      font-family: inherit;
+      line-height: 1.45;
       color: var(--text);
       outline: none;
+      resize: none;
+      min-height: 36px;
+      max-height: 120px;
+      overflow-y: auto;
     }
 
-    .composer-pill input::placeholder {
+    .composer-pill textarea::placeholder {
       color: var(--muted);
     }
 
@@ -817,10 +1025,11 @@
       .msg-row { max-width: 94%; }
       .btn-scroll-bottom { right: 12px; bottom: 10px; width: 34px; height: 34px; }
       .composer-pill { padding: 4px 5px 4px 14px; gap: 4px; }
-      .composer-pill input { font-size: 13.5px; padding: 7px 2px; }
+      .composer-pill textarea { font-size: 13.5px; padding: 7px 2px; min-height: 34px; }
       .btn-mic { width: 34px; height: 34px; }
       .btn-send { width: 36px; height: 36px; }
       .btn-mic svg, .btn-send svg { width: 17px; height: 17px; }
+      .dislike-custom-row { flex-direction: column; align-items: stretch; }
     }
   </style>
 </head>
@@ -921,7 +1130,7 @@
 
     <div class="footer-panel">
       <div class="composer-pill">
-        <input id="inp" type="text" placeholder="Nhập câu hỏi hoặc bấm micro để nói..." autocomplete="off" />
+        <textarea id="inp" rows="1" placeholder="Nhập câu hỏi hoặc bấm micro để nói..." autocomplete="off"></textarea>
         <button
           id="micBtn"
           class="btn-mic"
@@ -970,10 +1179,21 @@
     const themeMenuIconEl = document.getElementById("themeMenuIcon");
 
     const THEME_STORAGE_KEY = "huflit_rag_dark_mode";
+    const DISLIKE_REASON_TAGS = [
+      "Sai / thiếu thông tin",
+      "Không đúng ý",
+      "Khác"
+    ];
+
     let statsVisible = false;
     let toolsMenuOpen = false;
     let darkModeEnabled = false;
     let activeTypewriterToken = 0;
+    let lastSentQuery = "";
+    let stopVoiceRecognitionFn = null;
+    let messageSeq = 0;
+    let activeSpeakBtn = null;
+    let activeSpeechSessionId = 0;
 
     const MIC_IDLE_SVG = `
       <rect x="9" y="3" width="6" height="11" rx="3"></rect>
@@ -1002,14 +1222,11 @@
       <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
     `;
 
-    const COPY_IDLE_SVG = `
-      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-    `;
-
-    const COPY_DONE_SVG = `
-      <polyline points="20 6 9 17 4 12"></polyline>
-    `;
+    function autoResizeInput() {
+      if (!inpEl) return;
+      inpEl.style.height = "auto";
+      inpEl.style.height = Math.min(inpEl.scrollHeight, 120) + "px";
+    }
 
     function applyDarkMode(enabled, persist = true) {
       darkModeEnabled = Boolean(enabled);
@@ -1070,6 +1287,120 @@
     chatEl.addEventListener("scroll", updateScrollBottomBtn);
     window.addEventListener("resize", updateScrollBottomBtn);
 
+    function resetSpeakButtonUI(btn) {
+      if (!btn) return;
+      btn.classList.remove("speaking");
+      btn.textContent = "🔊 Nghe";
+      btn.title = "Nghe đọc câu trả lời";
+    }
+
+    function setSpeakingButtonUI(btn) {
+      if (!btn) return;
+      btn.classList.add("speaking");
+      btn.textContent = "⏹ Dừng";
+      btn.title = "Dừng đọc";
+    }
+
+    function stopSpeaking() {
+      activeSpeechSessionId++;
+      if (activeSpeakBtn) {
+        resetSpeakButtonUI(activeSpeakBtn);
+        activeSpeakBtn = null;
+      }
+      if ("speechSynthesis" in window) {
+        try {
+          window.speechSynthesis.cancel();
+        } catch (_) {}
+      }
+    }
+
+    function extractReadableBotText(bubble) {
+      if (!bubble) return "";
+      const clone = bubble.cloneNode(true);
+
+      clone
+        .querySelectorAll(
+          ".bubble-actions, .dislike-panel, .feedback-status, .suggestion-chips, .source-ref, button"
+        )
+        .forEach((el) => el.remove());
+
+      let text = clone.innerText || clone.textContent || "";
+      text = text.replace(/\*?\s*Nguồn tham khảo\s*:?\*?[\s\S]*$/i, "");
+
+      return text
+        .replace(/\b[\w-]+\.txt\b/gi, "")
+        .replace(/\s*\n+\s*/g, ". ")
+        .replace(/\s{2,}/g, " ")
+        .trim();
+    }
+
+    function pickVietnameseVoice() {
+      if (!("speechSynthesis" in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      return (
+        voices.find((v) => /^vi(-|_|$)/i.test(v.lang)) ||
+        voices.find((v) => /vietnam/i.test(v.name)) ||
+        null
+      );
+    }
+
+    function toggleSpeakBubble(bubble, speakBtn) {
+      if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+        alert("Trình duyệt hiện tại không hỗ trợ đọc văn bản (Text-to-Speech).");
+        return;
+      }
+
+      const isSameActiveBtn = activeSpeakBtn === speakBtn && window.speechSynthesis.speaking;
+      if (isSameActiveBtn) {
+        stopSpeaking();
+        return;
+      }
+
+      const textToRead = extractReadableBotText(bubble);
+      if (!textToRead) return;
+
+      stopSpeaking();
+      const sessionId = ++activeSpeechSessionId;
+      activeSpeakBtn = speakBtn;
+      setSpeakingButtonUI(speakBtn);
+
+      const utterance = new SpeechSynthesisUtterance(textToRead);
+      const viVoice = pickVietnameseVoice();
+      if (viVoice) {
+        utterance.voice = viVoice;
+        utterance.lang = viVoice.lang;
+      } else {
+        utterance.lang = "vi-VN";
+      }
+      utterance.rate = 1;
+      utterance.pitch = 1;
+
+      utterance.onend = () => {
+        if (sessionId !== activeSpeechSessionId) return;
+        resetSpeakButtonUI(speakBtn);
+        if (activeSpeakBtn === speakBtn) activeSpeakBtn = null;
+      };
+
+      utterance.onerror = () => {
+        if (sessionId !== activeSpeechSessionId) return;
+        resetSpeakButtonUI(speakBtn);
+        if (activeSpeakBtn === speakBtn) activeSpeakBtn = null;
+      };
+
+      try {
+        window.speechSynthesis.speak(utterance);
+      } catch (_) {
+        resetSpeakButtonUI(speakBtn);
+        if (activeSpeakBtn === speakBtn) activeSpeakBtn = null;
+      }
+    }
+
+    if ("speechSynthesis" in window && typeof window.speechSynthesis.onvoiceschanged !== "undefined") {
+      window.speechSynthesis.onvoiceschanged = () => {
+        pickVietnameseVoice();
+      };
+    }
+
     async function copyTextToClipboard(text) {
       if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
         try {
@@ -1093,27 +1424,232 @@
       }
     }
 
-    function attachCopyAction(bubble, includeSources = true) {
+    function extractBubbleContentForMeta(bubble) {
+      const clone = bubble.cloneNode(true);
+      clone.querySelectorAll(".bubble-actions, .dislike-panel, .feedback-status, .suggestion-chips").forEach((el) => el.remove());
+      const sourceNodes = Array.from(clone.querySelectorAll(".source-tag"));
+      const sources = sourceNodes.map((n) => (n.textContent || "").trim()).filter(Boolean);
+      const sourceRef = clone.querySelector(".source-ref");
+      if (sourceRef) sourceRef.remove();
+      const answerPreview = (clone.innerText || clone.textContent || "").trim().slice(0, 1000);
+      return { answerPreview, sources };
+    }
+
+    async function sendFeedbackToApi(payload) {
+      const res = await fetch("/api/feedback", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) {
+        const errBody = await res.text().catch(() => "");
+        throw new Error(`HTTP ${res.status} ${errBody}`);
+      }
+      return await res.json();
+    }
+
+    function renderSuggestionChips(bubble, suggestions = []) {
       if (!bubble) return;
-      const oldBar = bubble.querySelector(".bubble-actions");
-      if (oldBar) oldBar.remove();
+      bubble.querySelectorAll(".suggestion-chips").forEach((el) => el.remove());
+      if (!Array.isArray(suggestions) || suggestions.length === 0) return;
+
+      const wrap = document.createElement("div");
+      wrap.className = "suggestion-chips";
+
+      suggestions.forEach((item) => {
+        const label = (item && item.label) ? String(item.label) : "";
+        const queryText = (item && item.query) ? String(item.query) : label;
+        if (!label || !queryText) return;
+
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "suggestion-chip";
+        chip.textContent = label;
+        chip.title = queryText;
+        chip.addEventListener("click", () => {
+          sendMsg(queryText);
+        });
+        wrap.appendChild(chip);
+      });
+
+      if (wrap.children.length > 0) {
+        const actionsBar = bubble.querySelector(".bubble-actions");
+        if (actionsBar) {
+          bubble.insertBefore(wrap, actionsBar);
+        } else {
+          bubble.appendChild(wrap);
+        }
+      }
+    }
+
+    function attachBotActions(bubble, metaInfo = {}, includeSourcesInCopy = true) {
+      if (!bubble) return;
+      bubble.querySelectorAll(".bubble-actions, .dislike-panel, .feedback-status").forEach((el) => el.remove());
+
+      const messageId = bubble.dataset.messageId || `msg_${Date.now()}_${++messageSeq}`;
+      bubble.dataset.messageId = messageId;
+
+      let selectedTag = "";
 
       const bar = document.createElement("div");
       bar.className = "bubble-actions";
 
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "btn-copy";
-      btn.title = "Sao chép phản hồi";
-      btn.setAttribute("aria-label", "Sao chép phản hồi");
-      btn.innerHTML = `${COPY_IDLE_SVG}<span>Sao chép</span>`;
+      const likeBtn = document.createElement("button");
+      likeBtn.type = "button";
+      likeBtn.className = "btn-feedback";
+      likeBtn.textContent = "👍 Thích";
 
-      let resetTimer = null;
-      btn.addEventListener("click", async () => {
+      const dislikeBtn = document.createElement("button");
+      dislikeBtn.type = "button";
+      dislikeBtn.className = "btn-feedback";
+      dislikeBtn.textContent = "👎 Không thích";
+
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.className = "btn-copy";
+      copyBtn.textContent = "Sao chép";
+
+      const speakBtn = document.createElement("button");
+      speakBtn.type = "button";
+      speakBtn.className = "btn-speak";
+      speakBtn.textContent = "🔊 Nghe";
+      speakBtn.title = "Nghe đọc câu trả lời";
+      speakBtn.addEventListener("click", () => {
+        toggleSpeakBubble(bubble, speakBtn);
+      });
+
+      const dislikePanel = document.createElement("div");
+      dislikePanel.className = "dislike-panel";
+      dislikePanel.style.display = "none";
+
+      const panelTitle = document.createElement("div");
+      panelTitle.className = "dislike-panel-title";
+      panelTitle.textContent = "Chọn nhanh lý do hoặc nhập thêm rồi bấm Gửi:";
+
+      const tagsWrap = document.createElement("div");
+      tagsWrap.className = "dislike-tags";
+
+      const customRow = document.createElement("div");
+      customRow.className = "dislike-custom-row";
+
+      const customInput = document.createElement("input");
+      customInput.type = "text";
+      customInput.className = "dislike-custom-input";
+      customInput.maxLength = 300;
+      customInput.placeholder = "Nhập thêm lý do (tùy chọn)...";
+
+      const submitBtn = document.createElement("button");
+      submitBtn.type = "button";
+      submitBtn.className = "dislike-submit-btn";
+      submitBtn.textContent = "Gửi";
+
+      const statusEl = document.createElement("div");
+      statusEl.className = "feedback-status";
+
+      function showStatus(msg, isError = false) {
+        statusEl.textContent = msg;
+        statusEl.classList.add("visible");
+        statusEl.classList.toggle("error", isError);
+      }
+
+      function syncRatingVisual(rating) {
+        likeBtn.classList.toggle("active-like", rating === "like");
+        dislikeBtn.classList.toggle("active-dislike", rating === "dislike");
+        if (rating === "like") {
+          dislikePanel.style.display = "none";
+          selectedTag = "";
+          tagsWrap.querySelectorAll(".dislike-tag-btn").forEach((b) => b.classList.remove("selected"));
+        }
+      }
+
+      async function submitRating(rating, { collapsePanel = false } = {}) {
+        const extracted = extractBubbleContentForMeta(bubble);
+        const payload = {
+          message_id: messageId,
+          query: (metaInfo.query || lastSentQuery || "").trim(),
+          answer_preview: metaInfo.answerPreview || extracted.answerPreview,
+          sources: Array.isArray(metaInfo.sources) && metaInfo.sources.length
+            ? metaInfo.sources
+            : extracted.sources,
+          rating,
+          reason_tag: rating === "dislike" ? selectedTag : "",
+          custom_reason: rating === "dislike" ? customInput.value.trim() : ""
+        };
+
+        try {
+          await sendFeedbackToApi(payload);
+          if (rating === "like") {
+            showStatus("Đã ghi nhận đánh giá Thích. Cảm ơn bạn!", false);
+          } else {
+            const detail = [selectedTag, customInput.value.trim()].filter(Boolean).join(" - ");
+            showStatus(
+              detail
+                ? `Đã ghi nhận Không thích (${detail}). Cảm ơn bạn!`
+                : "Đã ghi nhận đánh giá Không thích. Cảm ơn bạn!",
+              false
+            );
+            if (collapsePanel) {
+              dislikePanel.style.display = "none";
+            }
+          }
+          if (statsVisible) {
+            await loadStats();
+          }
+        } catch (err) {
+          showStatus(`Lỗi gửi đánh giá: ${err.message || err}`, true);
+        }
+      }
+
+      const tagButtons = DISLIKE_REASON_TAGS.map((label) => {
+        const tagBtn = document.createElement("button");
+        tagBtn.type = "button";
+        tagBtn.className = "dislike-tag-btn";
+        tagBtn.textContent = label;
+        tagBtn.addEventListener("click", async () => {
+          selectedTag = selectedTag === label ? "" : label;
+          tagButtons.forEach((b) => {
+            b.classList.toggle("selected", b.textContent === selectedTag);
+          });
+          syncRatingVisual("dislike");
+          await submitRating("dislike", { collapsePanel: true });
+        });
+        tagsWrap.appendChild(tagBtn);
+        return tagBtn;
+      });
+
+      customInput.addEventListener("keydown", async (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          syncRatingVisual("dislike");
+          await submitRating("dislike", { collapsePanel: true });
+        }
+      });
+
+      submitBtn.addEventListener("click", async () => {
+        syncRatingVisual("dislike");
+        await submitRating("dislike", { collapsePanel: true });
+      });
+
+      likeBtn.addEventListener("click", async () => {
+        syncRatingVisual("like");
+        await submitRating("like");
+      });
+
+      dislikeBtn.addEventListener("click", () => {
+        syncRatingVisual("dislike");
+        const isHidden = dislikePanel.style.display === "none";
+        dislikePanel.style.display = isHidden ? "flex" : "none";
+        if (isHidden) {
+          statusEl.classList.remove("visible");
+          customInput.focus();
+        }
+      });
+
+      let resetCopyTimer = null;
+      copyBtn.addEventListener("click", async () => {
         const clone = bubble.cloneNode(true);
-        const actionsNode = clone.querySelector(".bubble-actions");
-        if (actionsNode) actionsNode.remove();
-        if (!includeSources) {
+        clone.querySelectorAll(".bubble-actions, .dislike-panel, .feedback-status, .suggestion-chips").forEach((el) => el.remove());
+        if (!includeSourcesInCopy) {
           const sourceNode = clone.querySelector(".source-ref");
           if (sourceNode) sourceNode.remove();
         }
@@ -1122,18 +1658,31 @@
 
         const ok = await copyTextToClipboard(textToCopy);
         if (ok) {
-          btn.classList.add("copied");
-          btn.innerHTML = `${COPY_DONE_SVG}<span>Đã sao chép</span>`;
-          clearTimeout(resetTimer);
-          resetTimer = setTimeout(() => {
-            btn.classList.remove("copied");
-            btn.innerHTML = `${COPY_IDLE_SVG}<span>Sao chép</span>`;
+          copyBtn.classList.add("copied");
+          copyBtn.textContent = "Đã sao chép";
+          clearTimeout(resetCopyTimer);
+          resetCopyTimer = setTimeout(() => {
+            copyBtn.classList.remove("copied");
+            copyBtn.textContent = "Sao chép";
           }, 1500);
         }
       });
 
-      bar.appendChild(btn);
+      customRow.appendChild(customInput);
+      customRow.appendChild(submitBtn);
+
+      dislikePanel.appendChild(panelTitle);
+      dislikePanel.appendChild(tagsWrap);
+      dislikePanel.appendChild(customRow);
+
+      bar.appendChild(likeBtn);
+      bar.appendChild(dislikeBtn);
+      bar.appendChild(copyBtn);
+      bar.appendChild(speakBtn);
+
       bubble.appendChild(bar);
+      bubble.appendChild(dislikePanel);
+      bubble.appendChild(statusEl);
     }
 
     function setToolsMenuOpen(open) {
@@ -1150,12 +1699,6 @@
     document.addEventListener("click", (event) => {
       if (!toolsMenuOpen) return;
       if (!toolsDropdownEl.contains(event.target) && !toolsMenuBtnEl.contains(event.target)) {
-        setToolsMenuOpen(false);
-      }
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && toolsMenuOpen) {
         setToolsMenuOpen(false);
       }
     });
@@ -1286,7 +1829,7 @@
     }
 
     function addMsg(role, text, timeStr = "", options = {}) {
-      const { withCopy = role === "bot" } = options;
+      const { withCopy = role === "bot", query = "", sources = [], suggestions = [] } = options;
       const row = document.createElement("div");
       row.className = "msg-row " + (role === "user" ? "user-row" : "bot-row");
 
@@ -1298,14 +1841,18 @@
 
       const bubble = document.createElement("div");
       bubble.className = "bubble " + (role === "user" ? "user-bubble" : "bot-bubble");
+      if (role === "bot") {
+        bubble.dataset.messageId = `msg_${Date.now()}_${++messageSeq}`;
+      }
 
       if (role === "user") {
         bubble.textContent = text;
       } else {
         bubble.innerHTML = renderBotHtml(text);
         if (withCopy) {
-          attachCopyAction(bubble);
+          attachBotActions(bubble, { query, sources });
         }
+        renderSuggestionChips(bubble, suggestions);
       }
 
       row.appendChild(meta);
@@ -1333,6 +1880,7 @@
     }
 
     async function loadHistory() {
+      stopSpeaking();
       activeTypewriterToken++;
       chatEl.innerHTML = "";
       try {
@@ -1344,8 +1892,12 @@
           return;
         }
         for (const item of items) {
-          addMsg("user", item.query || "", item.time || "");
-          addMsg("bot", item.answer || "");
+          const qText = item.query || "";
+          if (qText) {
+            lastSentQuery = qText;
+          }
+          addMsg("user", qText, item.time || "");
+          addMsg("bot", item.answer || "", "", { query: qText });
         }
       } catch (err) {
         addMsg("bot", "Không tải được lịch sử: " + err);
@@ -1357,6 +1909,7 @@
     async function clearHistory() {
       try {
         await fetch("/api/history", { method: "DELETE" });
+        lastSentQuery = "";
         await loadHistory();
         if (statsVisible) await loadStats();
       } catch (err) {
@@ -1379,6 +1932,7 @@
           <div class="stat-card"><div class="stat-label">Chế độ truy xuất</div><div class="stat-val">${escapeHtml(s.retrieval_mode)}</div></div>
           <div class="stat-card"><div class="stat-label">Model embedding</div><div class="stat-val">${escapeHtml(s.model_name)}</div></div>
           <div class="stat-card"><div class="stat-label">Lượt hỏi đã lưu</div><div class="stat-val">${s.history_count}</div></div>
+          <div class="stat-card"><div class="stat-label">Đánh giá 👍 / 👎</div><div class="stat-val">${s.like_count ?? 0} / ${s.dislike_count ?? 0}</div></div>
         `;
       } catch (err) {
         statsBoxEl.innerHTML = `<div class="stat-card">Lỗi tải stats: ${escapeHtml(err)}</div>`;
@@ -1405,11 +1959,15 @@
     async function sendMsg(presetText = null) {
       const q = (presetText ?? inpEl.value).trim();
       if (!q) return;
-      if (!presetText) inpEl.value = "";
+      if (!presetText) {
+        inpEl.value = "";
+        autoResizeInput();
+      }
 
+      lastSentQuery = q;
       const nowStr = new Date().toLocaleTimeString("vi-VN", { hour12: false });
       addMsg("user", q, nowStr);
-      const loadingBubble = addMsg("bot", "Đang tìm kiếm trong tài liệu...", "", { withCopy: false });
+      const loadingBubble = addMsg("bot", "Đang tìm kiếm trong tài liệu...", "", { withCopy: false, query: q });
       loadingBubble.classList.add("typing-active");
 
       try {
@@ -1420,9 +1978,12 @@
         });
         const data = await res.json();
         const finalAnswer = data.answer || "Không có phản hồi.";
+        const apiSources = Array.isArray(data.sources) ? data.sources : [];
+        const apiSuggestions = Array.isArray(data.suggestions) ? data.suggestions : [];
         await streamBotText(loadingBubble, finalAnswer, {
           onComplete: () => {
-            attachCopyAction(loadingBubble);
+            attachBotActions(loadingBubble, { query: q, sources: apiSources });
+            renderSuggestionChips(loadingBubble, apiSuggestions);
           }
         });
         if (statsVisible) await loadStats();
@@ -1430,7 +1991,7 @@
         const errText = "Lỗi kết nối tới server: " + err;
         await streamBotText(loadingBubble, errText, {
           onComplete: () => {
-            attachCopyAction(loadingBubble);
+            attachBotActions(loadingBubble, { query: q, sources: [] });
           }
         });
       }
@@ -1462,9 +2023,19 @@
         isListening = active;
         micBtnEl.classList.toggle("listening", active);
         micIconEl.innerHTML = active ? MIC_STOP_SVG : MIC_IDLE_SVG;
-        micBtnEl.title = active ? "Nhấn để dừng nghe" : "Đặt câu hỏi bằng giọng nói";
-        micBtnEl.setAttribute("aria-label", active ? "Nhấn để dừng nghe" : "Đặt câu hỏi bằng giọng nói");
+        micBtnEl.title = active ? "Nhấn để dừng nghe (hoặc Esc)" : "Đặt câu hỏi bằng giọng nói";
+        micBtnEl.setAttribute("aria-label", active ? "Nhấn để dừng nghe (hoặc Esc)" : "Đặt câu hỏi bằng giọng nói");
       }
+
+      stopVoiceRecognitionFn = () => {
+        if (!isListening) return false;
+        try {
+          recognition.stop();
+        } catch (_) {}
+        setListeningUI(false);
+        setVoiceStatus("Đã dừng nhận diện giọng nói.");
+        return true;
+      };
 
       micBtnEl.addEventListener("click", () => {
         if (isListening) {
@@ -1480,7 +2051,7 @@
 
       recognition.onstart = () => {
         setListeningUI(true);
-        setVoiceStatus("Đang nghe tiếng Việt... hãy nói câu hỏi rồi bấm nút gửi hoặc Enter.", "listening");
+        setVoiceStatus("Đang nghe tiếng Việt... hãy nói câu hỏi rồi bấm nút gửi hoặc Enter (Esc để dừng).", "listening");
       };
 
       recognition.onresult = (event) => {
@@ -1491,6 +2062,7 @@
         const cleaned = transcript.trim();
         if (cleaned) {
           inpEl.value = cleaned;
+          autoResizeInput();
           inpEl.focus();
         }
 
@@ -1520,16 +2092,84 @@
       };
     }
 
-    inpEl.addEventListener("keydown", (e) => {
-      if (e.key === "Enter") sendMsg();
-    });
+    function initKeyboardShortcuts() {
+      inpEl.addEventListener("input", autoResizeInput);
+
+      inpEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          if (e.shiftKey) {
+            setTimeout(autoResizeInput, 0);
+            return;
+          }
+          e.preventDefault();
+          sendMsg();
+          return;
+        }
+
+        if (e.key === "ArrowUp" && !e.shiftKey && !e.altKey && !e.ctrlKey && !e.metaKey) {
+          if (inpEl.value.trim() === "" && lastSentQuery) {
+            e.preventDefault();
+            inpEl.value = lastSentQuery;
+            autoResizeInput();
+            const len = inpEl.value.length;
+            inpEl.setSelectionRange(len, len);
+          }
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          let handled = false;
+          if (toolsMenuOpen) {
+            setToolsMenuOpen(false);
+            handled = true;
+          }
+          if (typeof stopVoiceRecognitionFn === "function" && stopVoiceRecognitionFn()) {
+            handled = true;
+          }
+          if (activeSpeakBtn) {
+            stopSpeaking();
+            handled = true;
+          }
+          if (handled) {
+            e.preventDefault();
+          }
+          return;
+        }
+
+        if (
+          e.key === "/" &&
+          !e.shiftKey &&
+          !e.altKey &&
+          !e.ctrlKey &&
+          !e.metaKey
+        ) {
+          const active = document.activeElement;
+          const isTypingTarget =
+            active &&
+            (active === inpEl ||
+              active.tagName === "INPUT" ||
+              active.tagName === "TEXTAREA" ||
+              active.isContentEditable);
+
+          if (!isTypingTarget) {
+            e.preventDefault();
+            inpEl.focus();
+            autoResizeInput();
+          }
+        }
+      });
+    }
 
     initDarkMode();
     initVoiceInput();
+    initKeyboardShortcuts();
+    autoResizeInput();
     loadSamples();
     loadHistory();
   </script>
 </body>
 </html>
+
 
 
