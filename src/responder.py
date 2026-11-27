@@ -8,7 +8,9 @@ from pathlib import Path
 from typing import Any
 
 
-UNANSWERED_LOG_FILE = Path("Data/unanswered_queries.json")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_DATA_DIR = PROJECT_ROOT / "Data"
+UNANSWERED_LOG_FILE = DEFAULT_DATA_DIR / "unanswered_queries.json"
 
 ABBREVIATIONS: dict[str, str] = {
     "hp": "học phí",
@@ -82,8 +84,11 @@ BROAD_QUERY_RE = re.compile(
 
 FOCUSED_PATTERNS: list[tuple[re.Pattern[str], re.Pattern[str]]] = [
     (
-        re.compile(r"\b(bao nhiêu\s+(tín chỉ|tc)|số tín chỉ|tích lũy\s+(bao nhiêu|mấy)\s*(tín chỉ|tc)?|ra trường\s*(cần|bao nhiêu)\s*(tín chỉ|tc)?)\b", re.IGNORECASE),
-        re.compile(r"\b(tín chỉ|tc|tích lũy|ra trường|tốt nghiệp)\b", re.IGNORECASE),
+        re.compile(
+            r"\b(bao nhiêu\s+(tín chỉ|tc)|số tín chỉ|tích lũy\s+(bao nhiêu|mấy)\s*(tín chỉ|tc)?|ra trường\s*(cần|bao nhiêu)\s*(tín chỉ|tc)?)\b",
+            re.IGNORECASE,
+        ),
+        re.compile(r"\b(tín chỉ|tc|tích lũy)\b", re.IGNORECASE),
     ),
     (
         re.compile(r"\b(bao nhiêu\s+(điểm|gpa)|điểm chuẩn|điểm tối thiểu|điểm rèn luyện|toeic)\b", re.IGNORECASE),
@@ -102,6 +107,61 @@ FOCUSED_PATTERNS: list[tuple[re.Pattern[str], re.Pattern[str]]] = [
         re.compile(r"\b(học phí|đồng|vnđ|triệu|miễn|giảm|gia hạn|đóng trễ)\b", re.IGNORECASE),
     ),
 ]
+
+MULTI_COHORT_TOPIC_RE = re.compile(
+    r"\b(tín chỉ|tc|tích lũy|điều kiện|tốt nghiệp|chương trình đào tạo|chuẩn đầu ra|ra trường)\b",
+    re.IGNORECASE,
+)
+
+EXPLICIT_COHORT_RE = re.compile(
+    r"\b(khóa\s*20\d{2}|khoa\s*20\d{2}|202[0-9]|k2[0-9])\b",
+    re.IGNORECASE,
+)
+
+MAJOR_ALIAS_GROUPS: list[list[str]] = [
+    ["công nghệ thông tin", "cntt"],
+    ["ngôn ngữ hàn quốc", "ngôn ngữ hàn", "nnh"],
+    ["ngôn ngữ anh", "nna"],
+    ["ngôn ngữ nhật", "nnn"],
+    ["kinh doanh quốc tế", "kdqt"],
+    ["luật kinh tế", "lkt"],
+    ["quản trị kinh doanh", "qtkd"],
+    ["thương mại điện tử", "tmđt", "tmdt"],
+    ["trí tuệ nhân tạo", "ttnt", "ai"],
+]
+
+MULTI_COHORT_MAJORS: dict[str, dict[str, Any]] = {
+    "Công nghệ thông tin": {
+        "aliases": ["công nghệ thông tin", "cntt"],
+        "cohorts": [
+            {
+                "label": "CNTT - Khóa 2023",
+                "credit_query": "Số tín chỉ ngành Công nghệ thông tin khóa 2023 là bao nhiêu?",
+                "grad_query": "Điều kiện tốt nghiệp ngành Công nghệ thông tin khóa 2023?",
+            },
+            {
+                "label": "CNTT - Khóa 2025",
+                "credit_query": "Số tín chỉ ngành Công nghệ thông tin khóa 2025 là bao nhiêu?",
+                "grad_query": "Điều kiện tốt nghiệp ngành Công nghệ thông tin khóa 2025?",
+            },
+        ],
+    },
+    "Ngôn ngữ Hàn": {
+        "aliases": ["ngôn ngữ hàn quốc", "ngôn ngữ hàn", "nnh"],
+        "cohorts": [
+            {
+                "label": "Ngôn ngữ Hàn - Khóa 2023",
+                "credit_query": "Số tín chỉ ngành Ngôn ngữ Hàn khóa 2023 là bao nhiêu?",
+                "grad_query": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn khóa 2023?",
+            },
+            {
+                "label": "Ngôn ngữ Hàn - Khóa 2025",
+                "credit_query": "Số tín chỉ ngành Ngôn ngữ Hàn khóa 2025 là bao nhiêu?",
+                "grad_query": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn khóa 2025?",
+            },
+        ],
+    },
+}
 
 
 def _strip_accents(text: str) -> str:
@@ -155,13 +215,52 @@ def is_meaningless_query(query: str) -> bool:
     return False
 
 
+def check_multi_cohort_major_query(query: str) -> dict[str, Any] | None:
+    """Hỏi lại khóa nếu câu hỏi nhắc đến ngành có >= 2 khóa nhưng chưa nêu rõ khóa."""
+    q_clean = re.sub(r"\s+", " ", query.strip().lower())
+    if not q_clean or EXPLICIT_COHORT_RE.search(q_clean):
+        return None
+    if not MULTI_COHORT_TOPIC_RE.search(q_clean):
+        return None
+
+    asks_credit = bool(re.search(r"\b(tín chỉ|tc|tích lũy)\b", q_clean))
+
+    for major_title, cfg in MULTI_COHORT_MAJORS.items():
+        aliases = cfg.get("aliases", [])
+        cohorts = cfg.get("cohorts", [])
+        if len(cohorts) < 2:
+            continue
+
+        matched = any(
+            re.search(rf"(?<![0-9a-zà-ỹ_]){re.escape(alias.lower())}(?![0-9a-zà-ỹ_])", q_clean)
+            for alias in aliases
+        )
+        if matched:
+            topic_label = "số tín chỉ" if asks_credit else "thông tin"
+            suggestions = [
+                {
+                    "label": c["label"],
+                    "query": c["credit_query"] if asks_credit else c["grad_query"],
+                }
+                for c in cohorts
+            ]
+            return {
+                "status": "clarification",
+                "clarification_needed": True,
+                "answer": (
+                    f"Ngành **{major_title}** hiện có dữ liệu của nhiều khóa. "
+                    f"Bạn đang hỏi {topic_label} của **khóa nào**?"
+                ),
+                "sources": [],
+                "top_score": 0.0,
+                "suggestions": suggestions,
+            }
+
+    return None
+
+
 def expand_query(query: str) -> str:
-    """
-    Chuẩn hóa và mở rộng câu hỏi của sinh viên:
-- Giữ nguyên từ gốc để không làm loãng từ khóa cụ thể (số tín chỉ, mã phòng, tên cơ sở...).
-- Bung các từ viết tắt đặc thù HUFLIT.
-- Lọc bớt từ đệm giao tiếp khi câu đủ dài.
-    """
+    """Chuẩn hóa và mở rộng câu hỏi của sinh viên."""
     cleaned = re.sub(r"\s+", " ", query.strip().lower())
     if not cleaned:
         return ""
@@ -185,11 +284,85 @@ def expand_query(query: str) -> str:
             expanded_parts = filtered
 
     expanded_str = " ".join(expanded_parts)
+
+    asks_credit_not_fee = (
+        re.search(r"\b(tín chỉ|tc|tích lũy|ra trường)\b", cleaned)
+        and not re.search(r"\b(học phí|hp|tiền|đồng|vnđ|triệu|đóng)\b", cleaned)
+    )
+    if asks_credit_not_fee:
+        expanded_str = (
+            f"{expanded_str} điều kiện tốt nghiệp tổng số tín chỉ tích lũy chương trình đào tạo"
+        ).strip()
+
     no_accent = _strip_accents(cleaned)
     if no_accent != cleaned and len(no_accent) <= 120:
         return f"{expanded_str} {no_accent}".strip()
 
     return expanded_str
+
+
+def _extract_query_major_group(q_lower: str) -> list[str] | None:
+    for group in MAJOR_ALIAS_GROUPS:
+        if any(
+            re.search(rf"(?<![0-9a-zà-ỹ_]){re.escape(alias.lower())}(?![0-9a-zà-ỹ_])", q_lower)
+            for alias in group
+        ):
+            return group
+    return None
+
+
+def _extract_query_cohort_year(q_lower: str) -> str | None:
+    match = re.search(r"\b(?:khóa|khoa|k)?\s*(20\d{2})\b", q_lower)
+    if match:
+        return match.group(1)
+    k_match = re.search(r"\bk(\d{2})\b", q_lower)
+    if k_match:
+        return f"20{k_match.group(1)}"
+    return None
+
+
+def _rank_results_by_major_cohort(query: str, results: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Ưu tiên các kết quả khớp đúng tên ngành và năm khóa khi câu hỏi có nêu rõ."""
+    if len(results) <= 1:
+        return results
+
+    q_lower = re.sub(r"\s+", " ", query.strip().lower())
+    major_group = _extract_query_major_group(q_lower)
+    cohort_year = _extract_query_cohort_year(q_lower)
+
+    if not major_group and not cohort_year:
+        return results
+
+    def _match_bonus(item: dict[str, Any]) -> float:
+        haystack = f"{item.get('source', '')} {item.get('text', '')}".lower()
+        haystack_no_accent = _strip_accents(haystack)
+        bonus = 0.0
+
+        if major_group:
+            major_ok = any(
+                re.search(rf"(?<![0-9a-zà-ỹ_]){re.escape(a.lower())}(?![0-9a-zà-ỹ_])", haystack)
+                or re.search(
+                    rf"(?<![0-9a-zà-ỹ_]){re.escape(_strip_accents(a.lower()))}(?![0-9a-zà-ỹ_])",
+                    haystack_no_accent,
+                )
+                for a in major_group
+            )
+            bonus += 0.25 if major_ok else -0.20
+
+        if cohort_year:
+            cohort_ok = bool(re.search(rf"(?<!\d){re.escape(cohort_year)}(?!\d)", haystack))
+            bonus += 0.20 if cohort_ok else -0.15
+
+        return bonus
+
+    scored_items = []
+    for idx, item in enumerate(results):
+        base_score = float(item.get("hybrid_score", 0.0))
+        adj_score = base_score + _match_bonus(item)
+        scored_items.append((adj_score, -idx, item))
+
+    scored_items.sort(key=lambda t: (t[0], t[1]), reverse=True)
+    return [t[2] for t in scored_items]
 
 
 def log_unanswered_query(
@@ -227,7 +400,79 @@ def log_unanswered_query(
 
 def _is_short_header_chunk(text: str) -> bool:
     cleaned = text.strip()
-    return len(cleaned) < 160 or (len(cleaned) < 220 and cleaned.endswith(":"))
+    return len(cleaned) < 220 or (len(cleaned) < 280 and cleaned.endswith(":"))
+
+
+def _chunk_to_dict(chunk_obj: Any) -> dict[str, Any]:
+    if isinstance(chunk_obj, dict):
+        return dict(chunk_obj)
+    return {
+        "chunk_id": getattr(chunk_obj, "chunk_id", ""),
+        "source": getattr(chunk_obj, "source", ""),
+        "text": getattr(chunk_obj, "text", ""),
+        "hybrid_score": 0.0,
+        "bm25_score": 0.0,
+        "vector_score": 0.0,
+    }
+
+
+def _read_full_source_text(top_src: str, data_dir: Path | None = None) -> str:
+    top_name = Path(top_src).name if top_src else ""
+    if not top_name:
+        return ""
+    candidate_dirs = [d for d in [data_dir, DEFAULT_DATA_DIR, Path("Data")] if d is not None]
+    for base_dir in candidate_dirs:
+        src_path = base_dir / top_name
+        if src_path.is_file():
+            try:
+                content = src_path.read_text(encoding="utf-8", errors="ignore").strip()
+                if content:
+                    return content
+            except Exception:
+                pass
+    return ""
+
+
+def _find_companion_chunk(
+    top_src: str,
+    top_id: str,
+    ranked_results: list[dict[str, Any]],
+    all_chunks: list[Any] | None = None,
+    data_dir: Path | None = None,
+) -> dict[str, Any] | None:
+    """Tìm chunk nội dung cùng nguồn khi chunk đứng đầu chỉ là tiêu đề ngắn."""
+    top_name = Path(top_src).name if top_src else ""
+
+    for cand in ranked_results[1:]:
+        cand_src = str(cand.get("source", ""))
+        if (cand_src == top_src or (top_name and Path(cand_src).name == top_name)) and str(
+            cand.get("chunk_id", "")
+        ) != top_id:
+            if str(cand.get("text", "")).strip():
+                return cand
+
+    if all_chunks:
+        for raw_chunk in all_chunks:
+            cand = _chunk_to_dict(raw_chunk)
+            cand_src = str(cand.get("source", ""))
+            if (cand_src == top_src or (top_name and Path(cand_src).name == top_name)) and str(
+                cand.get("chunk_id", "")
+            ) != top_id:
+                if str(cand.get("text", "")).strip():
+                    return cand
+
+    full_text = _read_full_source_text(top_src=top_src, data_dir=data_dir)
+    if full_text:
+        return {
+            "chunk_id": f"{top_name}#full",
+            "source": top_name,
+            "text": full_text,
+            "hybrid_score": 0.0,
+            "bm25_score": 0.0,
+            "vector_score": 0.0,
+        }
+
+    return None
 
 
 def _match_focused_answer_re(query: str) -> re.Pattern[str] | None:
@@ -249,36 +494,32 @@ def _match_focused_answer_re(query: str) -> re.Pattern[str] | None:
 
 
 def _extract_focused_excerpt(text: str, answer_re: re.Pattern[str]) -> str:
-    """Bóc đúng câu/dòng trọng tâm liên quan đến câu hỏi cụ thể từ đoạn văn bản dài."""
-    raw_lines = [ln.strip() for ln in str(text or "").splitlines() if ln.strip()]
-    if not raw_lines:
+    """Bóc đúng dòng/mệnh đề trọng tâm liên quan đến câu hỏi cụ thể."""
+    lines = [ln.strip() for ln in str(text or "").splitlines() if ln.strip()]
+    if not lines:
         return ""
 
-    units: list[str] = []
-    for ln in raw_lines:
-        # Tách các câu riêng lẻ nếu một dòng chứa nhiều câu dài
-        parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ỹ0-9\-*•])", ln) if p.strip()]
-        units.extend(parts if len(parts) > 1 else [ln])
+    header = lines[0] if len(lines[0]) <= 160 and not answer_re.search(lines[0]) else ""
 
-    matched_indices = [i for i, u in enumerate(units) if answer_re.search(u)]
-    if not matched_indices:
-        return ""
+    for ln in lines:
+        if not answer_re.search(ln):
+            continue
 
-    selected_indices: list[int] = []
-    # Giữ dòng tiêu đề/ngữ cảnh đầu tiên nếu ngắn để rõ đối tượng (ví dụ ngành/khóa)
-    if units and len(units[0]) <= 140 and not units[0].endswith(":") and 0 not in matched_indices:
-        selected_indices.append(0)
-    elif units and len(units) > 1 and units[0].endswith(":") and len(units[0]) <= 150 and 0 not in matched_indices:
-        selected_indices.append(0)
+        for sep in (";", "."):
+            parts = [p.strip() for p in ln.split(sep) if p.strip()]
+            matched = [p for p in parts if answer_re.search(p)]
+            if matched and len(" ".join(matched)) < len(ln):
+                ln = f"{sep} ".join(matched)
+                break
 
-    for idx in matched_indices:
-        if idx not in selected_indices:
-            selected_indices.append(idx)
+        comma_parts = [p.strip() for p in ln.split(",") if p.strip()]
+        if len(comma_parts) > 1 and answer_re.search(comma_parts[0]):
+            ln = comma_parts[0]
 
-    selected_indices.sort()
-    excerpt = "\n".join(units[i] for i in selected_indices[:4]).strip()
-    if excerpt and len(excerpt) < len(text.strip()):
-        return excerpt
+        if header:
+            return f"{header}\n\n{ln}".strip()
+        return ln
+
     return ""
 
 
@@ -289,10 +530,12 @@ def format_grounded_answer(
     min_vector_score: float = 0.68,
     expanded_query: str | None = None,
     log_unanswered: bool = True,
+    all_chunks: list[Any] | None = None,
+    data_dir: Path | None = None,
 ) -> dict[str, Any]:
     """
     Tổng hợp câu trả lời bám ngữ cảnh từ kết quả của HybridRetriever.
-    Trả về dict gồm: status ('ok' | 'low_confidence' | 'empty'), answer, sources, top_score.
+    Trả về dict gồm: status ('ok' | 'low_confidence' | 'empty' | 'clarification'), answer, sources, top_score, suggestions.
     """
     eff_expanded = expanded_query if expanded_query is not None else expand_query(query)
     try:
@@ -311,9 +554,15 @@ def format_grounded_answer(
             ),
             "sources": [],
             "top_score": 0.0,
+            "suggestions": [],
         }
 
-    top = results[0]
+    cohort_clarification = check_multi_cohort_major_query(query)
+    if cohort_clarification is not None:
+        return cohort_clarification
+
+    ranked_results = _rank_results_by_major_cohort(query, results)
+    top = ranked_results[0]
     top_score = float(top.get("hybrid_score", 0.0))
     top_bm25 = float(top.get("bm25_score", 0.0))
     top_vec = float(top.get("vector_score", 0.0))
@@ -332,63 +581,52 @@ def format_grounded_answer(
             ),
             "sources": [],
             "top_score": top_score,
+            "suggestions": [],
         }
 
     focused_re = _match_focused_answer_re(query)
     top_text = str(top.get("text", "")).strip()
-    focused_top_excerpt = _extract_focused_excerpt(top_text, focused_re) if focused_re else ""
+    top_src = str(top.get("source", ""))
+    top_id = str(top.get("chunk_id", ""))
+    effective_data_dir = data_dir or DEFAULT_DATA_DIR
 
-    if focused_top_excerpt and not _is_short_header_chunk(top_text):
-        selected = [top]
-    else:
-        threshold_keep = max(min_score * 0.85, top_score * 0.78)
-        selected = [r for r in results if float(r.get("hybrid_score", 0.0)) >= threshold_keep][:2]
-        if not selected:
-            selected = [top]
+    full_src_text = _read_full_source_text(top_src=top_src, data_dir=effective_data_dir)
+    if full_src_text and len(full_src_text) > len(top_text):
+        top = dict(top)
+        top["text"] = full_src_text
+        top_text = full_src_text
+    elif _is_short_header_chunk(top_text):
+        companion = _find_companion_chunk(
+            top_src=top_src,
+            top_id=top_id,
+            ranked_results=ranked_results,
+            all_chunks=all_chunks,
+            data_dir=effective_data_dir,
+        )
+        if companion is not None and str(companion.get("text", "")).strip():
+            comp_text = str(companion.get("text", "")).strip()
+            combined = top_text if comp_text.startswith(top_text) else f"{top_text}\n\n{comp_text}".strip()
+            top = dict(top)
+            top["text"] = combined
+            top_text = combined
 
-        if _is_short_header_chunk(top_text):
-            top_src = str(top.get("source", ""))
-            top_id = str(top.get("chunk_id", ""))
-            same_src_cand = next(
-                (
-                    cand
-                    for cand in results[1:]
-                    if str(cand.get("source", "")) == top_src
-                    and str(cand.get("chunk_id", "")) != top_id
-                ),
-                None,
-            )
-            if same_src_cand is not None:
-                selected = [top, same_src_cand]
-            elif len(results) > 1:
-                selected = [top, results[1]]
+    text = str(top.get("text", "")).strip()
+    if focused_re:
+        excerpt = _extract_focused_excerpt(text, focused_re)
+        if excerpt:
+            text = excerpt
 
-    body_parts: list[str] = []
-    sources_ordered: list[str] = []
-    for idx, item in enumerate(selected, start=1):
-        text = str(item.get("text", "")).strip()
-        if focused_re:
-            excerpt = _extract_focused_excerpt(text, focused_re)
-            if excerpt:
-                text = excerpt
-
-        src = str(item.get("source", "Tài liệu HUFLIT")).strip()
-        if src not in sources_ordered:
-            sources_ordered.append(src)
-
-        if len(selected) == 1:
-            body_parts.append(text)
-        else:
-            body_parts.append(f"**Ý {idx}:**\n{text}")
-
+    src = str(top.get("source", "Tài liệu HUFLIT")).strip()
+    sources_ordered = [src] if src else []
     source_line = f"\n\n*Nguồn tham khảo:* {', '.join(sources_ordered)}" if sources_ordered else ""
-    final_answer = "\n\n".join(body_parts).strip() + source_line
+    final_answer = text + source_line
 
     return {
         "status": "ok",
         "answer": final_answer,
         "sources": sources_ordered,
         "top_score": top_score,
+        "suggestions": [],
     }
 
 

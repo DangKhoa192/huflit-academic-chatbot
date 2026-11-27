@@ -405,6 +405,8 @@ def api_chat(req: ChatRequest):
         results=results,
         expanded_query=expanded,
         log_unanswered=True,
+        all_chunks=STATE.get("chunks"),
+        data_dir=DATA_DIR,
     )
     answer_text = str(response.get("answer", ""))
     append_history_item(query=query, answer=answer_text)

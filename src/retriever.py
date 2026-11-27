@@ -56,7 +56,6 @@ def split_into_chunks(
             continue
 
         candidate = f"{buffer}\n\n{block}".strip()
-        # Nếu buffer hiện tại quá ngắn (thường là tiêu đề/mở đầu) thì ưu tiên giữ cùng block kế tiếp
         if len(buffer) < min_standalone_chars and len(candidate) <= int(max_chars * 1.4):
             buffer = candidate
             continue

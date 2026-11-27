@@ -1105,5 +1105,230 @@
     "rating": "dislike",
     "reason_tag": "Không đúng ý",
     "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 00:36:37",
+    "message_id": "msg_1795800931590_10",
+    "query": "Điều kiện tốt nghiệp ngành Công nghệ thông tin HUFLIT là gì?",
+    "answer_preview": "Ý 1:Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2025:Sinh viên được xét công nhận tốt nghiệp nếu hội đủ các điều kiện sau:Hoàn tất các yêu cầu bắt buộc trong chương trình đào tạo và tích lũy ít nhất 135 TC.Đạt điểm trung bình tích lũy theo quy định hiện hành.Có chứng chỉ học phần Giáo dục quốc phòng và điểm đạt học phần Giáo dục thể chất.Có chứng chỉ TOEIC 450 điểm trở lên (hoặc tương đương).Không bị truy cứu trách nhiệm hình sự và không đang trong thời gian bị kỷ luật ở mức đình chỉ học tập cho đến thời điểm xét tốt nghiệp.Không quá thời hạn tối đa được phép học tại trường.Sinh viên tốt nghiệp được cấp bằng Cử nhân ngành Công nghệ thông tin của Bộ Giáo dục và Đào tạo Việt Nam.Ý 2:Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:Sinh viên được xét công nhận tốt nghiệp nếu hội đủ các điều kiện sau:Hoàn tất các yêu cầu bắt buộc trong chương trình đào tạo và tích lũy ít nh",
+    "sources": [
+      "DieuKienTotNghiepNganhCNTT_2025.txt",
+      "DieuKienTotNghiepNganhCNTT_2023.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 00:37:20",
+    "message_id": "msg_1795801000981_11",
+    "query": "Các cơ sở học của HUFLIT ở đâu?",
+    "answer_preview": "Ký hiệu phòng học và các cơ sở Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)Nhà trường thông báo về ký hiệu phòng học và các cơ sở (cập nhật bổ sung - ngày 15/09/2025) như sau:Kí hiệu A.., B.., HT6, LAB, PM..: Cơ sở 828 Sư Vạn Hạnh (Phường Hòa Hưng)Kí hiệu K..: Cơ sở 32 Trường Sơn (Phường Tân Sơn Hòa)",
+    "sources": [
+      "KyHieuPhongHocVaCacCoSoHuflit.txt"
+    ],
+    "rating": "dislike",
+    "reason_tag": "Không đúng ý",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 00:37:03",
+    "message_id": "msg_1795801018682_12",
+    "query": "Ký hiệu phòng học K, A, B, G và khu Hóc Môn nghĩa là gì?",
+    "answer_preview": "Ký hiệu phòng học và các cơ sở Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)(cập nhật bổ sung - ngày 15/09/2025)Nhà trường thông báo về ký hiệu phòng học và các cơ sở (cập nhật bổ sung - ngày 15/09/2025) như sau:Kí hiệu A.., B.., HT6, LAB, PM..: Cơ sở 828 Sư Vạn Hạnh (Phường Hòa Hưng)Kí hiệu K..: Cơ sở 32 Trường Sơn (Phường Tân Sơn Hòa)Kí hiệu HA.., HB..: Cơ sở 806 Lê Quang Đạo (Xã Hóc Môn)Kí hiệu G..: Cơ sở 52-70 Ba Gia (Phường Tân Sơn Nhất)Cơ sở học các môn Giáo dục thể chất:Cơ sở Hóc Môn: HB0601, HB0602-1, HB0602-2, HB0602-3, HB0602-4, HB0701, HB0702, HB0703, HB0704HSSK1, HSSK2: Sân sự kiệnHSĐN: Sân đa năngHSBĐ: Sân bóng đáHPKB1, HPKB2, HPKB3: Sân PickleballHBL1: Hồ bơi 317 địa chỉ 139 Đ Lê Lợi, Xã Hóc Môn",
+    "sources": [
+      "KyHieuPhongHocVaCacCoSoHuflit.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 00:37:32",
+    "message_id": "msg_1795801047190_13",
+    "query": "Phương pháp đánh giá kết quả học tập ngành CNTT như thế nào?",
+    "answer_preview": "Ý 1:Phương pháp đánh giá kết quả học tập của sinh viên ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:Ý 2:Các phương pháp đánh giá được sử dụng trong chương trình đào tạo của khoa CNTT được chia thành 2 loại chính là đánh giá theo tiến trình (On-going/Formative Assessment) và đánh giá tổng kết/định kỳ (Summative Assessment).⮚ Đánh giá tiến trình (On-going/Formative Assessment)Mục đích của đánh giá tiến trình là nhằm cung cấp kịp thời các thông tin phản hồi của người dạy và người học về những tiến bộ cũng như những điểm cần khắc phục xuất hiện trong quá trình dạy học.Các phương pháp đánh giá cụ thể với loại đánh giá tiến trình được TCE áp dụng gồm: đánh giá chuyên cần (Attendance Check), đánh giá bài tập (Work Assigment), và đánh giá thuyết trình (Oral Presentation).",
+    "sources": [
+      "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 00:38:01",
+    "message_id": "msg_1795801077806_19",
+    "query": "hdfbvhdv",
+    "answer_preview": "Mình chưa nhận diện được câu hỏi hợp lệ hoặc chưa tìm thấy thông tin phù hợp trong tài liệu HUFLIT. Bạn thử hỏi rõ hơn (ví dụ: điều kiện tốt nghiệp, gia hạn học phí, tín chỉ, cơ sở/phòng học) nhé.",
+    "sources": [],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 00:49:39",
+    "message_id": "msg_1795801767301_15",
+    "query": "Số tín chỉ ngành Công nghệ thông tin khóa 2025 là bao nhiêu?",
+    "answer_preview": "Thông báo về việc đóng học phí năm học 2026 – 2027Đối với sinh viên từ khóa 2025 trở về trước: 1.230.000 đồng/tín chỉĐơn giá tín chỉ áp dụng theo từng đối tượng sinh viên nêu trên, không phụ thuộc vào hình thức tổ chức giảng dạy và học tập.Đối với các môn học có tín chỉ thực hành, môn Thực tập thực tế (đối với sinh viên chuyên ngành Sư phạm thuộc Khoa Ngoại ngữ): đơn giá học phí/tín chỉ nhân hệ số 1.5.",
+    "sources": [
+      "DongHocPhiKhoa2025.txt"
+    ],
+    "rating": "dislike",
+    "reason_tag": "Không đúng ý",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:04:08",
+    "message_id": "msg_1795806243614_9",
+    "query": "Số tín chỉ ngành Ngôn ngữ Hàn khóa 2023 là bao nhiêu?",
+    "answer_preview": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn Quốc Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:SV phải hoàn tất 135 tín chỉ, có chứng chỉ Giáo dục thể chất, Giáo dục quốc phòng.Có chứng chỉ năng lực tiếng Hàn TOPIK II (cấp 4) do Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) cấp, các kỳ thi đánh giá năng lực tương đương TOPIK cấp 4 do các đơn vị khác hoặc nhà trường tổ chức.Có chứng chỉ MOS (Word, Excel).",
+    "sources": [
+      "DieuKienTotNghiepNganhNgonNguHan_2023.txt"
+    ],
+    "rating": "dislike",
+    "reason_tag": "Sai / thiếu thông tin",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:25:39",
+    "message_id": "msg_1795807519500_33",
+    "query": "",
+    "answer_preview": "Chào bạn! Hãy chọn một câu hỏi gợi ý ở trên hoặc nhập câu hỏi cần tư vấn.",
+    "sources": [],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:29:16",
+    "message_id": "msg_1795807690224_35",
+    "query": "Điều kiện tốt nghiệp ngành Công nghệ thông tin khóa 2025?",
+    "answer_preview": "Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2025:Sinh viên được xét công nhận tốt nghiệp nếu hội đủ các điều kiện sau:Hoàn tất các yêu cầu bắt buộc trong chương trình đào tạo và tích lũy ít nhất 135 TC.Đạt điểm trung bình tích lũy theo quy định hiện hành.Có chứng chỉ học phần Giáo dục quốc phòng và điểm đạt học phần Giáo dục thể chất.Có chứng chỉ TOEIC 450 điểm trở lên (hoặc tương đương).Không bị truy cứu trách nhiệm hình sự và không đang trong thời gian bị kỷ luật ở mức đình chỉ học tập cho đến thời điểm xét tốt nghiệp.Không quá thời hạn tối đa được phép học tại trường.Sinh viên tốt nghiệp được cấp bằng Cử nhân ngành Công nghệ thông tin của Bộ Giáo dục và Đào tạo Việt Nam.",
+    "sources": [
+      "DieuKienTotNghiepNganhCNTT_2025.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:29:32",
+    "message_id": "msg_1795807763033_36",
+    "query": "Điều kiện tốt nghiệp ngành Công nghệ thông tin khóa 2023?",
+    "answer_preview": "Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:Sinh viên được xét công nhận tốt nghiệp nếu hội đủ các điều kiện sau:Hoàn tất các yêu cầu bắt buộc trong chương trình đào tạo và tích lũy ít nhất 141 TC.Đạt điểm trung bình tích lũy theo quy định hiện hành.Có chứng chỉ học phần Giáo dục quốc phòng và điểm đạt học phần Giáo dục thể chất.Có chứng chỉ TOEIC 450 điểm trở lên (hoặc tương đương).Không bị truy cứu trách nhiệm hình sự và không đang trong thời gian bị kỷ luật ở mức đình chỉ học tập cho đến thời điểm xét tốt nghiệp.Không quá thời hạn tối đa được phép học tại trường.Sinh viên tốt nghiệp được cấp bằng Cử nhân ngành Công nghệ thông tin của Bộ Giáo dục và Đào tạo Việt Nam.",
+    "sources": [
+      "DieuKienTotNghiepNganhCNTT_2023.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:30:41",
+    "message_id": "msg_1795807834221_38",
+    "query": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn khóa 2025?",
+    "answer_preview": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn Quốc Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2025:− SV phải hoàn tất 135 tín chỉ, có chứng chỉ Giáo dục thể chất, Giáo dục quốc phòng.− Có chứng chỉ năng lực tiếng Hàn TOPIK II (135/300 điểm) do Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) cấp, các kỳ thi đánh giá năng lực tương đương TOPIKII (135 điểm) do các đơn vị khác hoặc nhà trường tổ chức.",
+    "sources": [
+      "DieuKienTotNghiepNganhNgonNguHan_2025.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:30:50",
+    "message_id": "msg_1795807845700_39",
+    "query": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn khóa 2023?",
+    "answer_preview": "Điều kiện tốt nghiệp ngành Ngôn ngữ Hàn Quốc Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:SV phải hoàn tất 135 tín chỉ, có chứng chỉ Giáo dục thể chất, Giáo dục quốc phòng.Có chứng chỉ năng lực tiếng Hàn TOPIK II (cấp 4) do Viện Giáo dục Quốc tế Quốc gia Hàn Quốc (NIIED) cấp, các kỳ thi đánh giá năng lực tương đương TOPIK cấp 4 do các đơn vị khác hoặc nhà trường tổ chức.Có chứng chỉ MOS (Word, Excel).",
+    "sources": [
+      "DieuKienTotNghiepNganhNgonNguHan_2023.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:31:45",
+    "message_id": "msg_1795807893537_42",
+    "query": "Số tín chỉ ngành Công nghệ thông tin khóa 2023 là bao nhiêu?",
+    "answer_preview": "Điều kiện tốt nghiệp ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:Hoàn tất các yêu cầu bắt buộc trong chương trình đào tạo và tích lũy ít nhất 141 TC",
+    "sources": [
+      "DieuKienTotNghiepNganhCNTT_2023.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:33:57",
+    "message_id": "msg_1795807920920_43",
+    "query": "Hướng dẫn gia hạn học phí",
+    "answer_preview": "Hướng dẫn gia hạn học phí Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)Sau khi có thông báo đóng tiền học phí mỗi đầu học kỳ, nhà trường sẽ đính kèm hướng dẫn Gia hạn học phí.Sinh viên thuộc diện gia đình chính sách, sinh viên có hoàn cảnh đặc biệt khó khăn không thể đóng học phí đúng hạn, hoặc không thể đóng đủ học phí theo quy định, đề nghị sinh viên thực hiện thủ tục xin gia hạn thời gian đóng học phí:Bước 1: Tải đơn xin gia hạn đóng học phí theo mẫu đã đăng trên website Trường.Bước 2: Điền đầy đủ thông tin theo mẫu.Bước 3: Nộp đơn đã điền đủ thông tin về văn phòng Khoa theo thời gian đã nêu rõ trong thông báo đóng học phí. Các Khoa tổng hợp và gửi về Phòng Chính trị - Công tác Sinh viên. Thời gian hoàn tất học phí của sinh viên được phép gia hạn tối đa 01 tháng tính từ hạn chót đóng học phí theo quy định.Lưu ý:Đơn xin gia hạn nộp học phí hợp lệ là đơn phải có chữ ký của người viết đơn và xác nhận của địa phương (bao gồm chữ ký v",
+    "sources": [
+      "HuongDanGiaHanHocPhi.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:34:10",
+    "message_id": "msg_1795808043883_44",
+    "query": "Đóng trễ học phí có bị ảnh hưởng gì không?",
+    "answer_preview": "Hướng dẫn gia hạn học phí Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)Sau khi có thông báo đóng tiền học phí mỗi đầu học kỳ, nhà trường sẽ đính kèm hướng dẫn Gia hạn học phí.Sinh viên thuộc diện gia đình chính sách, sinh viên có hoàn cảnh đặc biệt khó khăn không thể đóng học phí đúng hạn, hoặc không thể đóng đủ học phí theo quy định, đề nghị sinh viên thực hiện thủ tục xin gia hạn thời gian đóng học phí:Bước 1: Tải đơn xin gia hạn đóng học phí theo mẫu đã đăng trên website Trường.Bước 2: Điền đầy đủ thông tin theo mẫu.Bước 3: Nộp đơn đã điền đủ thông tin về văn phòng Khoa theo thời gian đã nêu rõ trong thông báo đóng học phí. Các Khoa tổng hợp và gửi về Phòng Chính trị - Công tác Sinh viên. Thời gian hoàn tất học phí của sinh viên được phép gia hạn tối đa 01 tháng tính từ hạn chót đóng học phí theo quy định.Lưu ý:Đơn xin gia hạn nộp học phí hợp lệ là đơn phải có chữ ký của người viết đơn và xác nhận của địa phương (bao gồm chữ ký v",
+    "sources": [
+      "HuongDanGiaHanHocPhi.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:34:32",
+    "message_id": "msg_1795808053843_45",
+    "query": "Ký hiệu phòng học K, A, B, G và khu Hóc Môn nghĩa là gì?",
+    "answer_preview": "Ký hiệu phòng học và các cơ sở Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT)(cập nhật bổ sung - ngày 15/09/2025)Nhà trường thông báo về ký hiệu phòng học và các cơ sở (cập nhật bổ sung - ngày 15/09/2025) như sau:Kí hiệu A.., B.., HT6, LAB, PM..: Cơ sở 828 Sư Vạn Hạnh (Phường Hòa Hưng)Kí hiệu K..: Cơ sở 32 Trường Sơn (Phường Tân Sơn Hòa)Kí hiệu HA.., HB..: Cơ sở 806 Lê Quang Đạo (Xã Hóc Môn)Kí hiệu G..: Cơ sở 52-70 Ba Gia (Phường Tân Sơn Nhất)Cơ sở học các môn Giáo dục thể chất:Cơ sở Hóc Môn: HB0601, HB0602-1, HB0602-2, HB0602-3, HB0602-4, HB0701, HB0702, HB0703, HB0704HSSK1, HSSK2: Sân sự kiệnHSĐN: Sân đa năngHSBĐ: Sân bóng đáHPKB1, HPKB2, HPKB3: Sân PickleballHBL1: Hồ bơi 317 địa chỉ 139 Đ Lê Lợi, Xã Hóc Môn",
+    "sources": [
+      "KyHieuPhongHocVaCacCoSoHuflit.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:36:02",
+    "message_id": "msg_1795808120659_47",
+    "query": "Cách tính điểm và xếp loại học tập được quy định ra sao?",
+    "answer_preview": "Phương pháp đánh giá kết quả học tập của sinh viên ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:Các phương pháp đánh giá được sử dụng trong chương trình đào tạo của khoa CNTT được chia thành 2 loại chính là đánh giá theo tiến trình (On-going/Formative Assessment) và đánh giá tổng kết/định kỳ (Summative Assessment).⮚ Đánh giá tiến trình (On-going/Formative Assessment)Mục đích của đánh giá tiến trình là nhằm cung cấp kịp thời các thông tin phản hồi của người dạy và người học về những tiến bộ cũng như những điểm cần khắc phục xuất hiện trong quá trình dạy học.Các phương pháp đánh giá cụ thể với loại đánh giá tiến trình được TCE áp dụng gồm: đánh giá chuyên cần (Attendance Check), đánh giá bài tập (Work Assigment), và đánh giá thuyết trình (Oral Presentation).1. Đánh giá chuyên cần (Attendence Check)Ngoài thời gian tự học, sự tham gia thường xuyên của sinh viên cũng như những đóng góp của sinh viên trong khóa học cũng phản ánh thái độ học tập của h",
+    "sources": [
+      "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt"
+    ],
+    "rating": "dislike",
+    "reason_tag": "Sai / thiếu thông tin",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:36:18",
+    "message_id": "msg_1795808081066_46",
+    "query": "Phương pháp đánh giá kết quả học tập ngành CNTT như thế nào?",
+    "answer_preview": "Phương pháp đánh giá kết quả học tập của sinh viên ngành Công nghệ thông tin Trường Đại học Ngoại ngữ - Tin học TP.HCM (HUFLIT) khóa 2023:Các phương pháp đánh giá được sử dụng trong chương trình đào tạo của khoa CNTT được chia thành 2 loại chính là đánh giá theo tiến trình (On-going/Formative Assessment) và đánh giá tổng kết/định kỳ (Summative Assessment).⮚ Đánh giá tiến trình (On-going/Formative Assessment)Mục đích của đánh giá tiến trình là nhằm cung cấp kịp thời các thông tin phản hồi của người dạy và người học về những tiến bộ cũng như những điểm cần khắc phục xuất hiện trong quá trình dạy học.Các phương pháp đánh giá cụ thể với loại đánh giá tiến trình được TCE áp dụng gồm: đánh giá chuyên cần (Attendance Check), đánh giá bài tập (Work Assigment), và đánh giá thuyết trình (Oral Presentation).1. Đánh giá chuyên cần (Attendence Check)Ngoài thời gian tự học, sự tham gia thường xuyên của sinh viên cũng như những đóng góp của sinh viên trong khóa học cũng phản ánh thái độ học tập của h",
+    "sources": [
+      "PhuongPhapDanhGiaKetQuaHocTapNganhCNTT_2023.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
+  },
+  {
+    "time": "2026-11-28 02:39:28",
+    "message_id": "msg_1795808353011_51",
+    "query": "Đóng hp??????????",
+    "answer_preview": "Thông báo về việc đóng học phí năm học 2026 – 2027Đối với sinh viên khóa 2026: đóng học phí theo thông báo trong giấy báo nhập học, mức thu là:Đối với các học phần lý luận chính trị, GDQP-AN, GDTC: 1.230.000 đồng/tín chỉĐối với các học phần khác: 1.330.000 đồng/tín chỉRiêng đối với môn thực hành mức học phí nhân hệ số 1.5/tín chỉ",
+    "sources": [
+      "DongHocPhiKhoa2026.txt"
+    ],
+    "rating": "like",
+    "reason_tag": "",
+    "custom_reason": ""
   }
 ]

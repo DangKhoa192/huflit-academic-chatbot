@@ -29,7 +29,6 @@ SAMPLE_TOPICS: dict[str, list[str]] = {
         "Đóng trễ học phí có bị ảnh hưởng gì không?",
     ],
     "Cơ sở / Phòng học": [
-        "Các cơ sở học của HUFLIT ở đâu?",
         "Ký hiệu phòng học K, A, B, G và khu Hóc Môn nghĩa là gì?",
     ],
     "Đánh giá kết quả học tập": [
